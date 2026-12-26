@@ -1,8 +1,21 @@
+![Portfolio — NEXT.JS SHOWCASE](docs/portfolio/cover.svg)
+
 # Personal Portfolio | Next.js Showcase
 
-**Next.js · React · Tailwind**
+`Next.js` &nbsp; `React` &nbsp; `Tailwind`
 
 A developer portfolio iteration with project, experience, skill and contact components.
+
+[Explore the source](#explore-the-source) · [Run locally](#run-locally) · [Project notes](#project-notes) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Portfolio iteration | What to explore |
+| :--- | :--- |
+| **Hero and projects** | Experience section |
+| **Reusable UI** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -28,4 +41,6 @@ Check the content for currency and review external integrations before deploymen
 
 See [LICENSE](LICENSE).
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
